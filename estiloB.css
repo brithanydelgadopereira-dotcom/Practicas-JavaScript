@@ -1,0 +1,29 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#cabecera{
+    
+    background-color: #ffd0ff;
+    padding: 10px; /*margen-interno*/
+    color: #ad19da;
+    text-align-last: center;
+}
+
+#menu{
+    background-color: #ad19da;
+    padding: 10px;
+    margin-bottom: 5px; /*margen abajo*/
+    text-align-last: center;
+}
+
+a.item_menu{
+    color: white; /*Color de texto*/
+    text-decoration: none; /*Quitar subrayado*/
+    padding-top: 10px; /*arriba*/
+    padding-bottom: 10px; /*abajo*/
+    padding-left: 5px; /*izq*/
+    padding-right: 5px; /*der*/
+
+}
+
